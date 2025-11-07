@@ -1,0 +1,129 @@
+*{
+    box-sizing: border-box;
+    padding-top: 0px;
+    margin-top: 0px;
+}
+/* /* .logo{
+    margin-left: 50px;
+    height: 60px;
+    width: 80px;
+    border: none;
+    border-radius: 100px;
+} */
+/* .navbar{
+    padding: 20px;
+    border: none;
+    border-radius: 60px;
+    height: 80px;
+} */ 
+#navbarNav a{
+    color: rgb(240, 226, 226);
+}
+#navbarNav a:hover{
+color:#ffb700;
+content: icon;
+}
+.main3{
+      background-size: cover;
+    background-position: center;
+    padding: 20px 40px;
+    height: 750px;
+}
+.main{
+    /* margin-top: 50px; */
+    background-image: url(../IMAGES/back.jpg) ;
+    background-size: cover;
+    background-position: center;
+    padding: 20px 40px;
+    height: 600px;
+    color: white;
+}
+.heading{
+    margin-top: 20px;
+}
+.heading-h1{
+    font-size: 500px !important;
+}
+.navbar-nav{
+    margin-left: 250px;
+}
+/* .main2{
+    background-image: url(../images/img4.jpg) ;
+    background-size: cover;
+    background-position: center;
+    padding: 20px 40px;
+    height: 650px;
+    color: white;
+    width: 100%;
+
+} */
+  #btns{
+      background-color:#f09410;;
+      border: none;
+      border-radius: 100px !important;
+  }
+  #btns:hover{
+     background-color:rgba(43, 45, 46, 0.6);
+     border: 5px #ffb700f0 solid;
+  }
+  #images{
+    border: 5px #ffb700 solid;
+    border-radius: 500px;
+    height: 700px;
+  }
+  .card{
+    background-color: rgb(20, 19, 19) !important;
+  }
+  .card:hover{
+   background-color:#f09410 !important;
+    transform: scale(1.1);
+  }
+  .pro{
+background-color: rgb(7, 7, 7);
+ padding: 50px;
+ height: 300px;
+ width: 100%;
+
+  }
+  #imagess{
+       border: none;
+    border-radius: 1000px !important;
+    height: 400px !important;
+    width: 500px !important;
+  }
+   #btnss{
+      background-color:#ffb700;
+  }
+  #btnss:hover{
+     background-color:#ffb700;
+  }
+  .container1{
+    padding: 10px !important;
+  }
+   #imagesss{
+       border: 5px #ffb700 solid;
+    border-radius: 1000px !important;
+    height: 350px !important;
+    width: 350px !important;
+  }
+  #btnsSS{
+     background-color:#f09410;
+  
+  }
+  #btnsSS:hover{
+     background-color:rgba(43, 45, 46, 0.6);
+  }
+  #email{
+    margin-top: 50px;
+    border:2px solid  #ffb700;
+    border-radius: 10px 30px;
+background-color: #020202;
+  }
+#imagessss{
+     border: 5px #ffb700f0 solid;
+    border-radius: 100px;
+    height: 700px;
+}
+.progress{
+   border:2px solid  #ffb700;
+}
